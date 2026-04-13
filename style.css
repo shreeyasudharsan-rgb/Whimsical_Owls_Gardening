@@ -1,0 +1,56 @@
+/*custom font*/
+@font-face {
+    font-family: Kablammo;
+    src: url(Kablammo-Regular-VariableFont_MORF.ttf);
+}
+/*sytle for heading*/
+h1{
+    font-family:Kablammo;
+    color: #F4D35E;
+    border-style: dashed;
+    border-color:pink;
+    padding: 1%;
+    background-color: aliceblue;
+}
+body{
+    background-image: url(pretty_tree.jpg);
+    /*extra - adding background image and making it fill the space*/
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    margin:2%
+}
+/*sytle for the title colors*/
+.red{
+    color: #CB7876;
+}
+.purple{
+    color: #BBA6DD;
+}
+.blue{
+    color: #81B2D9;
+}
+.green{
+    color: #62866C; 
+}
+/*sytle for img*/
+img{
+    float: left;
+    margin: 3px;
+}
+/*sytle for paragraph*/
+.nextTo{
+    font-family: Kablammo;
+    font-size:  large;
+    color:green;
+    background-color:aliceblue;
+}
+/*sytle for caption*/
+.caption{
+    float: left;
+    color:gray;
+    border-style: groove;
+    padding:1%;
+    background-color: rgb(204, 192, 181);
+}
