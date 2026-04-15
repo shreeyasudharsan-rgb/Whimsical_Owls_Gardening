@@ -45,9 +45,15 @@ img{
     font-size:  large;
     color:green;
     background-color:aliceblue;
+    margin-left: 30%;
+    border-style:outset;
+    border-color:#d82e22;
+    padding:1%;
 }
 /*sytle for caption*/
 .caption{
+    margin-top: 5%;
+    margin-right: 80%;
     float: left;
     color:gray;
     border-style: groove;
